@@ -3,6 +3,6 @@ The mod adds Christmas themed decorations of all kinds, most of the things added
 
 However some blocks and items have special functions, which not everyone knows about, which is why I decided to write this wiki.
 
-* Blocks
-* Items
+* [Blocks](https://github.com/TheMillman/ChristmasFestivity/wiki/Blocks)
+* [Items](https://github.com/TheMillman/ChristmasFestivity/wiki/Items)
 * Events
